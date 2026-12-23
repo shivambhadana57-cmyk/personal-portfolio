@@ -1,0 +1,267 @@
+
+/* Google Font and General Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f5fb;
+    color: #263238;
+    line-height: 1.7;
+}
+
+/* Header */
+
+header {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #172a45;
+    text-align: center;
+    padding: 18px 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+/* Navigation Hover Effect */
+
+nav a:hover {
+    color: #b9a8ff;
+    text-decoration: underline;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 15px;
+}
+
+/* Sections */
+
+section {
+    background-color: white;
+    margin: 25px 0;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #243b55;
+    margin-top: 0;
+    font-size: 26px;
+}
+
+/* About Section Image */
+
+#about img {
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* Skills Section */
+
+#skills ul {
+    padding-left: 25px;
+}
+
+#skills li {
+    margin-bottom: 8px;
+}
+
+/* Project Cards */
+
+article {
+    background-color: #f0efff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+/* Flexbox Project Layout */
+
+#projects .projects {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+#projects article {
+    flex: 1;
+    min-width: 0;
+    margin: 15px 0;
+}
+
+/* Project Card Hover Effect */
+
+article:hover {
+    transform: translateY(-5px);
+    background-color: #e5e1ff;
+}
+
+article h3 {
+    color: #493a8c;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Contact Form */
+
+input,
+textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+button {
+    background-color: #493a8c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Button Hover Effect */
+
+button:hover {
+    background-color: #243b55;
+    transform: scale(1.05);
+}
+
+/* Footer */
+
+footer {
+    background-color: #172a45;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Smooth Hover Transitions */
+
+nav a,
+button,
+article {
+    transition: all 0.3s ease;
+}
+
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    /* Stack project cards vertically */
+    #projects .projects {
+        flex-direction: column;
+    }
+
+    /* Adjust navigation links */
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    /* Reduce section spacing */
+    section {
+        padding: 20px;
+    }
+
+    /* Reduce heading size */
+    header h1 {
+        font-size: 28px;
+    }
+}
+/* Dark Mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode section {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+.dark-mode section h2,
+.dark-mode article h3 {
+    color: #b9a8ff;
+}
+
+.dark-mode article {
+    background-color: #333333;
+}
+
+/* Theme Button */
+#theme-toggle {
+    margin: 5px;
+    cursor: pointer;
+}
+
+/* Email Error Message */
+#email-error {
+    color: red;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.dark-mode #email-error {
+    color: #ff8080;
+}
+
+
+/* Back to Top Button */
+#back-to-top {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    background-color: #493a8c;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#back-to-top:hover {
+    background-color: #243b55;
+}
